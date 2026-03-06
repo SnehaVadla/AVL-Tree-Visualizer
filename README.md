@@ -6,7 +6,7 @@
 
 
 
-An AVL Tree is a self-balancing Binary Search Tree (BST). It was invented by Georgy Adelson-Velsky and Evgenii Landis in 1962. The name AVL comes from the first letters of their surnames.
+An AVL Tree is a self-balancing Binary Search Tree (BST). It was invented by Georgy Adelson-Velsky and Evgenii Landis in 1962. The name AVL comes from the first letters of their surnames. 
 
 
 
