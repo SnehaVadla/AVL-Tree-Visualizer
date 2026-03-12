@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AVL Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>AVL Tree Visualizer</h1>
+
+    <!-- Controls -->
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button id="insertBtn">Insert</button>
+        <button id="deleteBtn">Delete</button>
+        <button id="searchBtn">Search</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- Rotation message display -->
+    <p id="rotationInfo" style="font-weight:bold; color:#e74c3c; font-size:18px;"></p>
+
+    <!-- SVG container for the tree -->
+    <div id="tree-container">
+        <svg id="tree" width="1000" height="600"></svg>
+    </div>
+
+    <!-- Main JS -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    color: lightseagreen;
+    margin-top: 20px;
+}
+
+.controls{
+    margin: 20px 0;
+}
+
+input{
+    padding: 8px;
+    font-size: 16px;
+    width: 150px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    padding: 8px 16px;
+    margin: 5px;
+    font-size: 14px;
+    background-color: rgb(0, 0, 255);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(130, 215, 244);
+}
+
+#tree-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+svg{
+    background: lightgray;
+    border: 1px solid lightseagreen;
+}
+
+.node{
+    fill: #4CAF50;
+    stroke: #2e7d32;
+    stroke-width: 2;
+}
+
+.node-text{
+    fill: white;
+    font-size: 14px;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.link{
+    stroke: #555;
+    stroke-width: 2;
+}
+.node{
+    fill:#4CAF50;
+    stroke:#2e7d32;
+    stroke-width:2;
+    transition:all 0.5s ease;
+}
+
+.node-text{
+    fill:white;
+    font-size:14px;
+    text-anchor:middle;
+    dominant-baseline:middle;
+    pointer-events:none;
+}
+
+.link{
+    stroke:#555;
+    stroke-width:2;
+    transition:all 0.5s ease;
+}
+.node{
+    fill:#4CAF50;
+    stroke:#2e7d32;
+    stroke-width:2;
+    transition: all 0.7s ease;
+}
+
+.node-text{
+    fill:white;
+    font-size:12px;
+    text-anchor:middle;
+    dominant-baseline:middle;
+    pointer-events:none;
+}
+
+.link{
+    stroke:#555;
+    stroke-width:2;
+    transition: all 0.7s ease;
+}
+.node{
+    fill:#4CAF50;
+    stroke:#2e7d32;
+    stroke-width:2;
+    transition: all 1s ease;
+}
+
+.node-text{
+    fill:white;
+    font-size:12px;
+    text-anchor:middle;
+    dominant-baseline:middle;
+}
+
+.link{
+    stroke:#555;
+    stroke-width:2;
+    transition: all 1s ease;
+}  
